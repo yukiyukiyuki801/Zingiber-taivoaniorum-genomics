@@ -54,10 +54,10 @@ Main software used by these scripts:
 
 Final tables and plots use current paper species names:
 
-- `Z. taivoaniorum`
+- `Z. taivoanorum`
 - `Z. chengii`
 - `Z. shuanglongense`
 - `Z. oligophyllum`
 - `Z. mioga`
-- `Z. kawagoii`
+- `Z. pleiostachyum`
 

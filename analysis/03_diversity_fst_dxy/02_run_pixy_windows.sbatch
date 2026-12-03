@@ -24,10 +24,10 @@ pixy --stats pi fst dxy \
 
 pixy --stats pi fst dxy \
   --vcf "${VCF}" \
-  --populations "${PROJECT_DIR}/data/metadata/popmap_taivoaniorum.tsv" \
+  --populations "${PROJECT_DIR}/data/metadata/popmap_taivoanorum.tsv" \
   --window_size 50000 \
   --n_cores "${SLURM_CPUS_PER_TASK}" \
   --output_folder "${PROJECT_DIR}/results/pixy" \
   --bypass_invariant_check \
-  --output_prefix taivoaniorum
+  --output_prefix taivoanorum
 

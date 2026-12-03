@@ -9,7 +9,8 @@ from pathlib import Path
 
 
 ALIASES = {
-    "Z.taivoaniorum": "Z. taivoaniorum",
+    "Z.taivoaniorum": "Z. taivoanorum",  # raw label (former spelling)
+    "Z.taivoanorum": "Z. taivoanorum",
     "Z.shuanglongense": "Z. shuanglongense",
     "Z.chengii": "Z. chengii",
 }
